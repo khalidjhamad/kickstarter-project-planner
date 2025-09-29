@@ -9,7 +9,8 @@ The project is to understand the backers behavior and what attracts them for the
 
 ## Tools Used
 - Excel
-
+## Excel file
+- https://docs.google.com/spreadsheets/d/1XKjEqJZc731DQgii57bnzQYT7NOfbhDP/edit?usp=drive_link&ouid=108900098462953537722&rtpof=true&sd=true
 
 
 
